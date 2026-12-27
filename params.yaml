@@ -1,2 +1,2 @@
-version: 1
-model: linear
+version: 2 
+model: forest 
