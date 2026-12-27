@@ -1,0 +1,5 @@
+outs:
+- md5: 714c07af504b1f401da7491cfd9ed5f0
+  size: 4539
+  hash: md5
+  path: freight.csv
